@@ -1,1 +1,4 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+
+/* Giữ nguyên dòng import ng-zorro của bạn ở dưới */
+@import 'ng-zorro-antd/ng-zorro-antd.min.css';

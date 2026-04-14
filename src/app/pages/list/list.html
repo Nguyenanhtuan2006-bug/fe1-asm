@@ -1,0 +1,56 @@
+<div class="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
+  
+  <div class="p-6 border-b border-slate-200 flex justify-between items-center bg-white">
+    <div>
+      <h2 class="text-xl font-bold text-slate-800">Danh sách sản phẩm</h2>
+      <p class="text-sm text-slate-500 mt-1">Quản lý tất cả sản phẩm trong cửa hàng của bạn.</p>
+    </div>
+    <a routerLink="/add" class="bg-indigo-600 hover:bg-indigo-700 text-white px-5 py-2.5 rounded-lg text-sm font-medium transition-colors shadow-sm flex items-center gap-2">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+      Thêm mới
+    </a>
+  </div>
+
+  <div class="overflow-x-auto">
+    <table class="w-full text-left border-collapse">
+      <thead>
+        <tr class="bg-slate-50 text-slate-500 text-xs uppercase tracking-wider">
+          <th class="p-4 font-semibold border-b border-slate-200">Mã SP</th>
+          <th class="p-4 font-semibold border-b border-slate-200">Tên sản phẩm</th>
+          <th class="p-4 font-semibold border-b border-slate-200">Trạng thái</th>
+          <th class="p-4 font-semibold border-b border-slate-200">Giá</th>
+          <th class="p-4 font-semibold border-b border-slate-200 text-right">Hành động</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-100">
+        
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <td class="p-4 text-slate-500 font-medium">#SP001</td>
+          <td class="p-4 font-semibold text-slate-800">Bàn phím cơ Logitech MX</td>
+          <td class="p-4">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-emerald-100 text-emerald-700">Còn hàng</span>
+          </td>
+          <td class="p-4 text-slate-600">2,500,000đ</td>
+          <td class="p-4 text-right space-x-4">
+            <a routerLink="/edit/1" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm transition-colors">Sửa</a>
+            <button class="text-red-500 hover:text-red-700 font-medium text-sm transition-colors">Xóa</button>
+          </td>
+        </tr>
+
+        <tr class="hover:bg-slate-50/80 transition-colors">
+          <td class="p-4 text-slate-500 font-medium">#SP002</td>
+          <td class="p-4 font-semibold text-slate-800">Chuột không dây Apple</td>
+          <td class="p-4">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-rose-100 text-rose-700">Hết hàng</span>
+          </td>
+          <td class="p-4 text-slate-600">1,990,000đ</td>
+          <td class="p-4 text-right space-x-4">
+            <a routerLink="/edit/2" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm transition-colors">Sửa</a>
+            <button class="text-red-500 hover:text-red-700 font-medium text-sm transition-colors">Xóa</button>
+          </td>
+        </tr>
+
+      </tbody>
+    </table>
+  </div>
+</div>

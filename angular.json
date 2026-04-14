@@ -2,11 +2,12 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "6861c35b-ca41-4e20-bde6-9e2e3ce10c9c"
   },
   "newProjectRoot": "projects",
   "projects": {
-    "Baithi": {
+    "wd20307": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -24,17 +25,8 @@
                 "input": "public"
               }
             ],
-            "styles": [
-              "src/styles.css"
-            ],
-            "server": "src/main.server.ts",
-            "outputMode": "server",
-            "security": {
-              "allowedHosts": []
-            },
-            "ssr": {
-              "entry": "src/server.ts"
-            }
+
+            "styles": ["./node_modules/ng-zorro-antd/ng-zorro-antd.min.css", "src/styles.css"]
           },
           "configurations": {
             "production": {
@@ -64,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "Baithi:build:production"
+              "buildTarget": "wd20307:build:production"
             },
             "development": {
-              "buildTarget": "Baithi:build:development"
+              "buildTarget": "wd20307:build:development"
             }
           },
           "defaultConfiguration": "development"
